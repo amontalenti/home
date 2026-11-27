@@ -209,6 +209,7 @@ vagrant (optional, via https://www.vagrantup.com/downloads.html)
 ghostty (compile via https://ghostty.org/docs/install/build)
 
 # desktop goodies
+gnome-system-monitor
 flameshot
 terminator
 gdebi
