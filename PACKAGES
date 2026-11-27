@@ -186,10 +186,7 @@ chatgpt (via https://learn.chatgpt.com/docs/linux/linux-app)
 node (via mise)
 
 # java
-sdkman
-openjdk-21-jdk
-# openjdk-21-jdk is EOL on December 31, 2029
-# openjdk-11-jdk was LTS until Sept 2023
+java (via mise, e.g. `mise use -g java@25`)
 
 # clojure
 lein (via http://leiningen.org/)
@@ -334,7 +331,6 @@ ripgrep-all (aka rga, via https://github.com/phiresky/ripgrep-all)
 fsearch (via ppa:christian-boxdoerfer/fsearch-stable)
 ttyplot (from https://github.com/tenox7/ttyplot)
 hub (via ppa:cpick/hub)
-lazygit (via ppa:lazygit-team/release)
 broot (via https://dystroy.org/broot/)
 neovim (via ppa:neovim-ppa/stable)
 glow (via https://snapcraft.io/glow)
