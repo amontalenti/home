@@ -410,8 +410,10 @@ Window Management and Monitors
 
 I use GNOME Desktop with ``gnome-shell`` and ``Wayland``. I keep the
 keybindings simple, leaning on both the built-in ``gnome-shell`` workspace
-manager and the `Ubuntu Tiling Assistant`_. These are my key binding
-customizations in ``dconf`` dump format::
+manager and the `Ubuntu Tiling Assistant`_. (As of Ubuntu 26.04, Tiling
+Assistant ships inside the bundled ``gnome-shell-ubuntu-extensions`` package,
+not its own package; the keybindings below still apply.) These are my key
+binding customizations in ``dconf`` dump format::
 
     [org/gnome/desktop/wm/keybindings]
     begin-move=@as []
@@ -432,9 +434,10 @@ customizations in ``dconf`` dump format::
     tile-right-half=['<Super>Right']
     tile-top-half=['<Super>Page_Up']
 
-Typically, I am at a single 1080p landscape monitor, namely the 14" one
-built-in to my Lenovo X1C. Occasionally I run two 1080p landscape monitors via
-my laptop built-in plus a portable ASUS ZenScreen MB16AC.
+Typically, I am at a single landscape monitor, namely the 2880x1920
+one built-in to my Framework Laptop 13 Pro, at 2X scaling, so it gives me the
+room of a 1440x960 screen. Occasionally I add a second landscape monitor, a
+portable 1080p ASUS ZenScreen MB16AC, next to the laptop built-in.
 
 My most ergonomic setup is at my office desk, with 2x 4K monitors, namely two
 `Dell U2723QE`_'s. When at my office desk, I run 1 in landscape mode and 1 in

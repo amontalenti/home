@@ -46,9 +46,6 @@ zsh
 # ---
 # python install and dev necessities
 build-essential
-python-setuptools
-python2.7-dev
-python-tk
 python3-dev
 python3-venv
 python3-tk
@@ -97,20 +94,16 @@ apache2-utils
 run-one
 tree
 ddrescue
-xidle
-xprintidle
-xdotool
 edid-decode
 magic-wormhole
 age
-byzanz
 grub-customizer
 pdftk
 tidy
 pngquant
 sysfsutils
 piper
-neofetch
+fastfetch
 bat
 bison
 earlyoom
@@ -123,7 +116,6 @@ exfatprogs
 
 # optional console network debugging tools
 mitmproxy
-kismet
 httrack
 
 # backup tools
@@ -132,8 +124,10 @@ rclone
 restic (single binary via https://github.com/restic/restic/releases)
 httm (via https://github.com/kimono-koans/ppa)
 
-# if intel GPU, for intel_gpu_top
+# if intel GPU: intel_gpu_top, VA-API video decode/encode
 intel-gpu-tools
+intel-media-va-driver
+vainfo
 # if nvidia GPU, for nvtop
 nvtop
 
@@ -222,14 +216,11 @@ ghostty (compile via https://ghostty.org/docs/install/build)
 flameshot
 terminator
 gdebi
-xsel
 gpick
 meld
 pavucontrol
 pdf-presenter-console
 glipper
-xsel
-xclip
 libreoffice-style-sifr
 psensors
 indicator-sensors
@@ -241,6 +232,17 @@ texlive-xetex
 fonts-hack-ttf
 gimp
 alacarte
+
+# X11-only tools: on Wayland (GNOME 50+) these only reach XWayland apps
+# Wayland equivalents: wl-clipboard (for xsel/xclip), wtype (for xdotool key/type)
+xsel
+xclip
+xdotool
+xprintidle
+xidle
+byzanz
+wl-clipboard
+wtype
 
 # optional desktop goodies
 celluloid (via snap)
@@ -306,6 +308,7 @@ network-manager-vpnc
 uhubctl
 # hdd monitoring
 smartmontools
+fwupd
 # battery module
 acpi-call-dkms
 # intel cpu frequency scaling
@@ -318,9 +321,6 @@ tlp (via ppa:linrunner/tlp)
 pstate-frequency (via https://github.com/pyamsoft/pstate-frequency.git)
 
 # thermald prevents an intel cpu from overheating
-# note: on X1 Carbon Gen 11, the CPU ID check isn't working, so use...
-# https://unix.stackexchange.com/a/342488
-# ... to edit thermald.service and add --ignore-cpuid-check to startup
 thermald
 
 # lenovo cpu throttling fixes -- only needed on X1C Gen 8, not X1C Gen 11
@@ -348,17 +348,23 @@ btm (via https://github.com/ClementTsang/bottom)
 fex (via https://github.com/18alantom/fex)
 macchina (via cargo install macchina)
 
-# Output of `gnome-extensions list | sort`
-caffeine@patapon.info
+# GNOME extensions I use (from `gnome-extensions list | sort`)
+advanced-alt-tab@G-dH.github.com
+autohide-battery@sitnik.ru
 ding@rastersoft.com
+just-perfection-desktop@just-perfection
 moveclock@kuvaus.org
 removeclock@sudfish.com
 runcat@kolesnikov.se
+snapd-prompting@canonical.com
+snapd-search-provider@canonical.com
 tailscale-status@maxgallup.github.com
 tiling-assistant@ubuntu.com
 ubuntu-appindicators@ubuntu.com
 ubuntu-dock@ubuntu.com
+usbee@bitcreed.us
 Vitals@CoreCoding.com
+web-search-provider@ubuntu.com
 
 # vim plugins
 # ---
