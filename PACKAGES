@@ -97,7 +97,6 @@ ddrescue
 edid-decode
 magic-wormhole
 age
-grub-customizer
 pdftk
 tidy
 pngquant
@@ -252,7 +251,6 @@ pitivi (via flatpak)
 shotwell (via flatpak)
 cpufreq-indicator
 wireshark
-grub-customizer
 audacity
 
 # ebooks
