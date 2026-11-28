@@ -316,6 +316,14 @@ tlp (via ppa:linrunner/tlp)
 # intel pstate management -- only needed on older laptops
 pstate-frequency (via https://github.com/pyamsoft/pstate-frequency.git)
 
+# Framework 13 Pro speakers: Framework's Dolby tuning as a PipeWire filter-chain
+# git clone https://github.com/antoinecellerier/speaker-tuning-to-easyeffects ~/src/speaker-tuning-to-easyeffects
+# then: uv run dolby_to_pipewire.py <Framework driver bundle .exe>  (see ~/LINUX.md)
+lsp-plugins-lv2
+calf-plugins
+lilv-utils
+libspa-0.2-modules-extra
+
 # thermald prevents an intel cpu from overheating
 thermald
 
