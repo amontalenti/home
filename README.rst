@@ -434,6 +434,13 @@ binding customizations in ``dconf`` dump format::
     tile-right-half=['<Super>Right']
     tile-top-half=['<Super>Page_Up']
 
+I also remap Caps Lock to Escape (handy in ``vim``). I used to do this with
+``setxkbmap -option caps:escape`` in ``~/.xprofile``, but that only works in X11
+sessions. Under GNOME on Wayland, the keyboard options live in GNOME's own
+settings instead::
+
+    gsettings set org.gnome.desktop.input-sources xkb-options "['caps:escape']"
+
 Typically, I am at a single landscape monitor, namely the 2880x1920
 one built-in to my Framework Laptop 13 Pro, at 2X scaling, so it gives me the
 room of a 1440x960 screen. Occasionally I add a second landscape monitor, a
