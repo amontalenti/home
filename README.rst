@@ -441,14 +441,20 @@ settings instead::
 
     gsettings set org.gnome.desktop.input-sources xkb-options "['caps:escape']"
 
-Typically, I am at a single landscape monitor, namely the 2880x1920
-one built-in to my Framework Laptop 13 Pro, at 2X scaling, so it gives me the
-room of a 1440x960 screen. Occasionally I add a second landscape monitor, a
-portable 1080p ASUS ZenScreen MB16AC, next to the laptop built-in.
+Also: on a HiDPI laptop, the default text console font (e.g. Ctrl+Alt+F3) is
+tiny.  Set ``FONTFACE="Terminus"`` and ``FONTSIZE="16x32"`` in
+``/etc/default/console-setup``, then run::
+
+    sudo setupcon --force --save && sudo update-initramfs -u
+
+I am typically at a single landscape monitor, namely the 2880x1920 one built-in
+to my Framework Laptop 13 Pro, at 2X scaling, so it gives me the room of a
+1440x960 screen. Occasionally I add a second landscape monitor. When traveling,
+a portable 1080p ASUS ZenScreen MB16AC, next to the laptop built-in.
 
 My most ergonomic setup is at my office desk, with 2x 4K monitors, namely two
 `Dell U2723QE`_'s. When at my office desk, I run 1 in landscape mode and 1 in
-portrait mode. I dock the landscape monitor via a `Caldigit TS4`_ and the
+portrait mode. I dock the landscape monitor via a `CalDigit TS4`_ and the
 portrait monitor via a direct HDMI connection.
 
 Even when I'm running 4K monitors, I use 2X scaling so they behave like 1080p
@@ -462,4 +468,4 @@ landscape monitors.
 
 .. _Ubuntu Tiling Assistant: https://gist.github.com/amontalenti/9d508c40a72ef469c1d870cc1ec17071
 .. _Dell U2723QE: https://www.delltechnologies.com/asset/en-gb/products/electronics-and-accessories/technical-support/dell-ultrasharp-27-and-32-usbc-hub-monitors-u2723qe-u3223qe-datasheet.pdf
-.. _Caldigit TS4: https://www.caldigit.com/thunderbolt-station-4/
+.. _CalDigit TS4: https://www.caldigit.com/thunderbolt-station-4/
